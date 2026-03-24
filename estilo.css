@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+body {
+    font-family: 'Lato', sans-serif; /* Requisito del PDF  */
+    margin: 0;
+    background-color: #f9f9f9;
+}
+
+header h1 {
+    background-color: #8bc34a; /* Verde solicitado  */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* La tarjeta (el div con borde rojo original) */
+.song {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    margin: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px; /* Esquinas redondeadas  */
+    box-shadow: 4px 4px 20px 0px #000000cc; /* Sombra del PDF  */
+}
+
+.artist {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.song-image-container {
+    width: 100%;
+}
+
+.song-image {
+    width: 100%;
+    display: block;
+    border-radius: 5px; /* Redondeado de imagen  */
+}
+
+.song-title {
+    color: #8bc34a;
+    font-size: 16pt;
+    text-align: center;
+    text-transform: uppercase; /* Transformación a mayúsculas  */
+    margin: 15px 0;
+}
+
+.play-button-pause {
+    background-color: #8bc34a;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    font-weight: bold;
+    border-top: 2px solid black; /* Borde superior solicitado  */
+    padding: 20px;
+    margin-top: 20px;
+}
